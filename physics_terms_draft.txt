@@ -1,0 +1,5 @@
+Quantum Entanglement: A phenomenon where two or more particles become linked in such a way that they share the same quantum state, regardless of the distance between them.
+General Relativity: Einstein's theory of gravitation, which posits that the observed gravitational effect between masses results from their warping of spacetime.
+Thermodynamics: The branch of physics concerned with heat and its relation to other forms of energy and work.
+Electromagnetism: The interaction of electric currents and magnetic fields.
+Quantum Chromodynamics: The theory of the strong interaction between quarks and gluons, the fundamental particles that make up hadrons (like protons and neutrons).
